@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vranda Cake & Cafe</title>
+  <style>
+    /* Basic Page Setup */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fffaf8;
+      color: #333333;
+    }
+
+    /* Navigation Bar */
+    header {
+      background-color: #8b3f4a;
+      padding: 15px 20px;
+    }
+
+    .navbar {
+      max-width: 900px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #ffffff;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background-color: #f1c7c5;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    .hero h1 {
+      color: #8b3f4a;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      background-color: #8b3f4a;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .btn:hover {
+      background-color: #6f303a;
+    }
+
+    /* Content Sections */
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    h2 {
+      color: #8b3f4a;
+      border-bottom: 2px solid #8b3f4a;
+      padding-bottom: 6px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    /* Product Cards */
+    .card-container {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #dddddd;
+      border-radius: 6px;
+      padding: 15px;
+      flex: 1;
+    }
+
+    .card h3 {
+      color: #8b3f4a;
+      margin-top: 0;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      background-color: #ffffff;
+    }
+
+    table, th, td {
+      border: 1px solid #cccccc;
+    }
+
+    th {
+      background-color: #8b3f4a;
+      color: #ffffff;
+      padding: 10px;
+      text-align: left;
+    }
+
+    td {
+      padding: 10px;
+    }
+
+    /* Contact & Form */
+    form {
+      background-color: #ffffff;
+      border: 1px solid #dddddd;
+      padding: 20px;
+      border-radius: 6px;
+      max-width: 500px;
+      margin-top: 15px;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+      border: 1px solid #cccccc;
+      border-radius: 4px;
+    }
+
+    textarea {
+      height: 80px;
+    }
+
+    #confirmation-msg {
+      display: none;
+      margin-top: 12px;
+      padding: 10px;
+      background-color: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+      border-radius: 4px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333333;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .card-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="navbar">
+      <div class="logo">Vranda Cake & Cafe</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#specialties">Specialties</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Vranda Cake & Cafe</h1>
+    <p>Fresh homemade cakes, cafe snacks, and celebration items in Barnagar.</p>
+    <a href="#menu" class="btn">View Our Menu</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container">
+    <h2>About Us</h2>
+    <p>Vranda Cake & Cafe is located at MP Chowk in Barnagar, Madhya Pradesh.</p>
+    <p>We have been serving customers for over 3 years, offering fresh homemade cakes, hot snacks, beverages, chocolates, and party decoration items for all occasions.</p>
+  </section>
+
+  <!-- Specialties Section -->
+  <section id="specialties" class="container">
+    <h2>Our Specialties</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Homemade Cakes</h3>
+        <p>Freshly baked custom cakes for birthdays and family celebrations.</p>
+      </div>
+      <div class="card">
+        <h3>Hot Snacks</h3>
+        <p>Baked samosa (₹30), cheese baked samosa (₹40), and veg burgers (₹60).</p>
+      </div>
+      <div class="card">
+        <h3>Celebration Items</h3>
+        <p>Balloons, ribbons, candles, and assorted chocolates (₹10 – ₹400).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="container">
+    <h2>Menu & Prices</h2>
+    <table>
+      <tr>
+        <th>Category</th>
+        <th>Item</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Snacks</td>
+        <td>Baked Samosa</td>
+        <td>₹30</td>
+      </tr>
+      <tr>
+        <td>Snacks</td>
+        <td>Cheese Baked Samosa</td>
+        <td>₹40</td>
+      </tr>
+      <tr>
+        <td>Snacks</td>
+        <td>Veg Burger</td>
+        <td>₹60</td>
+      </tr>
+      <tr>
+        <td>Chocolates</td>
+        <td>Assorted Chocolates</td>
+        <td>₹10 – ₹400</td>
+      </tr>
+      <tr>
+        <td>Cakes</td>
+        <td>Custom Homemade Cakes</td>
+        <td>As per size/flavor</td>
+      </tr>
+      <tr>
+        <td>Beverages</td>
+        <td>Cold Drinks</td>
+        <td>MRP</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Contact & Enquiry Section -->
+  <section id="contact" class="container">
+    <h2>Contact & Order Enquiry</h2>
+    <p><strong>Address:</strong> MP Chowk, Barnagar, Madhya Pradesh</p>
+    <p><strong>Timing:</strong> 9:00 AM – 9:30 PM (All Days)</p>
+
+    <form id="orderForm">
+      <div class="form-group">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Your Order or Query:</label>
+        <textarea id="message" required></textarea>
+      </div>
+      <button type="submit" class="btn">Submit Enquiry</button>
+      <div id="confirmation-msg">Thank you! Your enquiry has been sent.</div>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Vranda Cake & Cafe, Barnagar. All rights reserved.</p>
+  </footer>
+
+  <!-- Basic JavaScript (DOM Manipulation) -->
+  <script>
+    var form = document.getElementById("orderForm");
+    var confirmation = document.getElementById("confirmation-msg");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+      confirmation.style.display = "block";
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>
